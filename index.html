@@ -1,0 +1,1556 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ukiyo Hotel | Boutique Sanctuary in Petaling Jaya, Malaysia</title>
+  <meta name="description" content="Welcome to Ukiyo Hotel, a captivating oasis nestled in the vibrant heart of Petaling Jaya, Malaysia. Formerly known as Lisa de Inn." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#171310',
+            charcoal: '#211C18',
+            ivory: '#FAF7F2',
+            sand: '#E8E3DC',
+            gold: '#C5A059',
+            goldDark: '#A6823D',
+            cobalt: '#1D3E8A',
+            muted: '#5E5751'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #171310;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    @keyframes kenBurnsSlow {
+      0% { transform: scale(1.0); }
+      100% { transform: scale(1.08); }
+    }
+    .animate-ken-burns {
+      animation: kenBurnsSlow 15s ease-out forwards;
+    }
+
+    @keyframes fadeUpSlow {
+      0% { opacity: 0; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUpSlow 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      75% { transform: scale(1.4); opacity: 0; }
+      100% { transform: scale(1.4); opacity: 0; }
+    }
+    .animate-pulse-ring {
+      animation: pulseRing 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5A059;
+    }
+  </style>
+</head>
+<body class="selection:bg-gold selection:text-espresso">
+
+  <!-- =======================================================================
+       1. STICKY TRANSPARENT-TO-SOLID HEADER & NAVIGATION
+       ======================================================================= -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-gradient-to-b from-espresso/85 via-espresso/45 to-transparent text-ivory py-5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">
+      <!-- Left: Ukiyo Hotel Brand Crest & Wordmark -->
+      <a href="#home" class="flex items-center gap-3.5 group">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 transition-transform duration-500 group-hover:scale-105">
+          <rect x="1" y="1" width="38" height="38" stroke="#C5A059" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="12" stroke="#1D3E8A" stroke-width="1.4"/>
+          <path id="crest-u" d="M15.2 13.5V21.2C15.2 24.1 17.2 26 20 26C22.8 26 24.8 24.1 24.8 21.2V13.5H22.5V21.1C22.5 22.8 21.5 23.9 20 23.9C18.5 23.9 17.5 22.8 17.5 21.1V13.5H15.2Z" fill="#FAF7F2"/>
+        </svg>
+        <div>
+          <span class="font-serif-display block text-2xl sm:text-[26px] tracking-[0.16em] font-semibold leading-none">
+            Ukiyo <span class="text-sm font-sans font-light tracking-[0.25em] uppercase">Hotel</span>
+          </span>
+          <span id="brand-sub" class="block text-[9px] tracking-[0.3em] uppercase mt-1 text-[#E5D3B3] transition-colors">
+            PETALING JAYA • MALAYSIA
+          </span>
+        </div>
+      </a>
+
+      <!-- Center: Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#home" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Home</a>
+        <a href="#rooms" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Rooms &amp; Suites</a>
+        <a href="#explore" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Explore Hotel</a>
+        <a href="#offers" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Offers</a>
+        <a href="#location" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Location</a>
+        <a href="#contact" class="text-[11px] uppercase tracking-[0.22em] font-medium py-1 hover:text-gold transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right: BOOK NOW CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-4">
+        <button onclick="openBookingModal('deluxe')" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-goldDark text-espresso font-semibold text-[11px] uppercase tracking-[0.22em] px-6 py-3 transition-all duration-300 cursor-pointer">
+          BOOK NOW
+        </button>
+        <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 border border-white/30 text-current hover:border-gold transition-colors cursor-pointer">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-espresso text-ivory border-t border-white/10 mt-4">
+      <div class="px-6 py-6 flex flex-col space-y-4">
+        <a href="#home" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Home</a>
+        <a href="#rooms" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Rooms &amp; Suites</a>
+        <a href="#explore" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Explore Hotel</a>
+        <a href="#offers" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Offers</a>
+        <a href="#location" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Location</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="text-xs uppercase tracking-[0.24em] py-2 border-b border-white/10 hover:text-gold">Contact</a>
+        <button onclick="closeMobileMenu(); openBookingModal('deluxe');" class="w-full mt-2 bg-gold text-espresso font-semibold text-xs uppercase tracking-[0.22em] py-3.5 text-center cursor-pointer">
+          BOOK NOW
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       2. FULL-SCREEN CINEMATIC HERO SLIDER
+       ======================================================================= -->
+  <section id="home" class="relative h-screen min-h-[680px] max-h-[1080px] w-full overflow-hidden bg-espresso">
+    <div id="hero-slides-container" class="absolute inset-0"></div>
+
+    <!-- Center Hero Overlay Typography -->
+    <div class="relative z-20 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-ivory pt-10 pb-20">
+      <div class="flex items-center gap-1.5 mb-5 animate-fade-up">
+        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
+        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
+        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
+        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
+        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
+      </div>
+
+      <p id="hero-eyebrow" class="text-[11px] sm:text-xs uppercase tracking-[0.36em] text-[#E5D3B3] mb-4 animate-fade-up">
+        SEKSYEN 17 • PETALING JAYA, SELANGOR
+      </p>
+
+      <h1 id="hero-title" class="font-serif-display text-4xl sm:text-6xl md:text-7xl lg:text-[82px] font-normal tracking-[0.12em] leading-[1.06] text-white mb-6 animate-fade-up">
+        UKIYO HOTEL
+      </h1>
+
+      <div class="w-16 h-[1px] bg-gold mb-6"></div>
+
+      <p id="hero-subtitle" class="max-w-2xl text-sm sm:text-base md:text-lg text-ivory/90 font-light leading-relaxed mb-10">
+        Allow us to be your home away from home — a captivating sanctuary where Petaling Jaya’s rich heritage seamlessly intertwines with contemporary serenity.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+        <button onclick="openBookingModal('deluxe')" class="w-full sm:w-auto bg-gold hover:bg-goldDark text-espresso font-semibold text-xs uppercase tracking-[0.22em] px-9 py-4 transition-all duration-300 cursor-pointer">
+          BOOK NOW
+        </button>
+        <a href="#explore" class="w-full sm:w-auto border border-white/50 hover:border-gold hover:bg-white/10 text-white text-xs uppercase tracking-[0.22em] px-9 py-4 transition-all duration-300">
+          GET TO KNOW US
+        </a>
+      </div>
+    </div>
+
+    <!-- Carousel Navigation Arrows -->
+    <button onclick="changeHeroSlide(-1)" aria-label="Previous Slide" class="hidden md:flex absolute left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 items-center justify-center border border-white/25 text-white/80 hover:border-gold hover:text-gold transition-colors cursor-pointer">
+      <i data-lucide="chevron-left" class="w-5 h-5"></i>
+    </button>
+    <button onclick="changeHeroSlide(1)" aria-label="Next Slide" class="hidden md:flex absolute right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 items-center justify-center border border-white/25 text-white/80 hover:border-gold hover:text-gold transition-colors cursor-pointer">
+      <i data-lucide="chevron-right" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Slide Indicators -->
+    <div id="hero-dots" class="absolute bottom-24 lg:bottom-28 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3"></div>
+  </section>
+
+  <!-- =======================================================================
+       3. BOOK YOUR RESERVATION / REQUEST QUOTE BAR (FROM SCREENSHOT)
+       ======================================================================= -->
+  <section id="reservation-bar" class="relative z-30 max-w-6xl mx-auto px-5 sm:px-8 -mt-14 lg:-mt-16">
+    <div class="bg-[#E8E3DC] border border-[#D4CEC4] shadow-[0_22px_55px_rgba(23,19,16,0.14)] p-6 sm:p-9">
+      <div class="text-center mb-6">
+        <p class="text-[10px] uppercase tracking-[0.3em] text-goldDark font-semibold mb-1">DIRECT CONCIERGE DESK</p>
+        <h2 class="font-serif-display text-3xl sm:text-4xl text-espresso tracking-[0.06em] font-normal">
+          BOOK YOUR RESERVATION
+        </h2>
+      </div>
+
+      <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Check-In -->
+          <div class="bg-white/80 border-b-2 border-espresso/30 focus-within:border-cobalt px-4 py-3">
+            <label for="bar-checkin" class="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-muted font-semibold mb-1.5">
+              <i data-lucide="calendar" class="w-3.5 h-3.5 text-cobalt"></i>
+              <span>Check-In</span>
+            </label>
+            <input type="date" id="bar-checkin" required class="w-full text-sm text-espresso font-medium bg-transparent focus:outline-none cursor-pointer" />
+          </div>
+
+          <!-- Check-Out -->
+          <div class="bg-white/80 border-b-2 border-espresso/30 focus-within:border-cobalt px-4 py-3">
+            <label for="bar-checkout" class="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-muted font-semibold mb-1.5">
+              <i data-lucide="calendar" class="w-3.5 h-3.5 text-cobalt"></i>
+              <span>Check-Out</span>
+            </label>
+            <input type="date" id="bar-checkout" required class="w-full text-sm text-espresso font-medium bg-transparent focus:outline-none cursor-pointer" />
+          </div>
+
+          <!-- Select Room -->
+          <div class="bg-white/80 border-b-2 border-espresso/30 focus-within:border-cobalt px-4 py-3">
+            <label for="bar-room" class="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-muted font-semibold mb-1.5">
+              <i data-lucide="bed-double" class="w-3.5 h-3.5 text-cobalt"></i>
+              <span>Select Room</span>
+            </label>
+            <select id="bar-room" class="w-full text-sm text-espresso font-medium bg-transparent focus:outline-none cursor-pointer">
+              <option value="standard-twin">Standard Twin Room</option>
+              <option value="standard-queen">Standard Queen Room</option>
+              <option value="deluxe" selected>Deluxe Room</option>
+              <option value="executive">Executive Suite</option>
+            </select>
+          </div>
+
+          <!-- Phone -->
+          <div class="bg-white/80 border-b-2 border-espresso/30 focus-within:border-cobalt px-4 py-3">
+            <label for="bar-phone" class="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-muted font-semibold mb-1.5">
+              <i data-lucide="phone" class="w-3.5 h-3.5 text-cobalt"></i>
+              <span>Phone</span>
+            </label>
+            <input type="tel" id="bar-phone" required placeholder="+60 10-277 6996" class="w-full text-sm text-espresso font-medium bg-transparent placeholder:text-muted/50 focus:outline-none" />
+          </div>
+        </div>
+
+        <!-- Verification Checkbox & Request Quote Button -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <label class="inline-flex items-center gap-3 bg-white border border-[#D4CEC4] px-4 py-2.5 cursor-pointer select-none shadow-xs">
+            <input type="checkbox" id="human-check" required class="w-4 h-4 accent-cobalt cursor-pointer" />
+            <span class="text-xs text-espresso font-medium">I'm not a robot</span>
+            <span class="text-[9px] uppercase tracking-wider text-muted border-l border-[#E4DDD3] pl-2.5">reCAPTCHA Verified</span>
+          </label>
+
+          <button type="submit" class="w-full sm:w-auto border border-espresso bg-espresso hover:bg-cobalt hover:border-cobalt text-white font-semibold text-xs uppercase tracking-[0.24em] px-10 py-4 rounded-full transition-all duration-300 cursor-pointer">
+            REQUEST QUOTE
+          </button>
+        </div>
+
+        <!-- Live Quote Feedback Banner -->
+        <div id="quote-feedback" class="hidden bg-white border-l-4 border-cobalt p-4 sm:p-5 text-xs sm:text-sm text-espresso flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div id="quote-feedback-text"></div>
+          <button type="button" onclick="proceedToFullBookingFromBar()" class="shrink-0 bg-gold hover:bg-goldDark text-espresso font-semibold text-[10px] uppercase tracking-[0.2em] px-5 py-2.5 cursor-pointer">
+            Complete Instant Booking
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       4. WELCOME & "GET TO KNOW US" SECTION (EXACT SCREENSHOT STORY)
+       ======================================================================= -->
+  <section id="explore" class="py-20 lg:py-28 bg-ivory">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <!-- Top Welcome Quote -->
+      <div class="max-w-3xl mx-auto text-center mb-16 lg:mb-20">
+        <p class="text-[11px] uppercase tracking-[0.32em] text-goldDark font-semibold mb-4">WELCOME</p>
+        <blockquote class="font-serif-display text-2xl sm:text-4xl text-espresso font-normal leading-relaxed">
+          “Allow us to be your home away from home, our accommodations offer a sanctuary for relaxation and a haven for indulging in the pleasures of the here and now.”
+        </blockquote>
+        <div class="w-14 h-[1px] bg-gold mx-auto mt-6"></div>
+      </div>
+
+      <!-- Asymmetric Two-Column "GET TO KNOW US" -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Left: Staggered Cobalt & Warm Wood Interior Photos -->
+        <div class="lg:col-span-6 relative">
+          <div class="grid grid-cols-12 gap-4 items-end">
+            <div class="col-span-6 overflow-hidden group border-b-4 border-cobalt">
+              <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=85'" alt="Ukiyo Hotel Boutique Dressing & Tea Nook" class="w-full h-[340px] sm:h-[430px] object-cover transition-transform duration-700 group-hover:scale-105" />
+            </div>
+            <div class="col-span-6 overflow-hidden group mb-8 border-t-4 border-gold p-2 bg-white shadow-md">
+              <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=85'" alt="Ukiyo Hotel Signature Bedroom" class="w-full h-[270px] sm:h-[340px] object-cover transition-transform duration-700 group-hover:scale-105" />
+            </div>
+          </div>
+          <div class="hidden sm:block absolute -bottom-4 left-6 bg-espresso text-ivory px-6 py-3.5 border-l-2 border-gold">
+            <p class="font-serif-display italic text-base text-[#E5D3B3]">
+              “Ukiyo” — Embracing the transient, living beauty of the present moment.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Authentic Ukiyo Hotel Story -->
+        <div class="lg:col-span-6">
+          <p class="text-[11px] uppercase tracking-[0.28em] text-cobalt font-semibold mb-3">
+            SEKSYEN 17 • PETALING JAYA
+          </p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal leading-[1.12] mb-6">
+            GET TO KNOW US
+          </h2>
+          <div class="w-12 h-[1px] bg-gold mb-6"></div>
+          <p class="text-sm sm:text-base text-muted leading-relaxed font-light mb-5">
+            Welcome to <strong class="font-medium text-espresso">Ukiyo Hotel</strong>, a captivating oasis nestled in the vibrant heart of Petaling Jaya, Malaysia. Formerly known as <strong class="font-medium text-espresso">Lisa de Inn</strong>, our hotel has undergone a remarkable transformation to embrace the profound essence of <em>“ukiyo,”</em> a Japanese term that gracefully encapsulates the transient and ever-evolving nature of life.
+          </p>
+          <p class="text-sm sm:text-base text-muted leading-relaxed font-light mb-8">
+            Situated at the crossroads of Petaling Jaya’s rich heritage and dynamic growth, Ukiyo Hotel invites you to embark on a journey where tradition seamlessly intertwines with modernity. Our meticulously designed spaces and thoughtful amenities reflect the spirit of ukiyo, creating an atmosphere that resonates with both tranquillity and excitement.
+          </p>
+
+          <div class="grid grid-cols-3 gap-5 py-5 border-y border-[#E4DDD3] mb-8">
+            <div>
+              <span class="font-serif-display text-3xl text-espresso block">4</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-muted">Curated Room Tiers</span>
+            </div>
+            <div>
+              <span class="font-serif-display text-3xl text-espresso block">24/7</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-muted">Contactless Access</span>
+            </div>
+            <div>
+              <span class="font-serif-display text-3xl text-espresso block">PJ 17</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-muted">Central Location</span>
+            </div>
+          </div>
+
+          <button onclick="openModal('story-modal')" class="inline-flex items-center gap-3 bg-espresso hover:bg-cobalt text-white text-xs uppercase tracking-[0.22em] font-semibold px-8 py-4 transition-colors duration-300 cursor-pointer">
+            <span>Discover Our Transformation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       5. MODERN ACCOMMODATION HIGHLIGHTS BANNER (EXACT 4 ITEMS FROM SCREENSHOT)
+       ======================================================================= -->
+  <section class="relative py-20 lg:py-24 bg-espresso text-ivory overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=2000&q=85" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=85'" alt="Modern Accommodation at Ukiyo Hotel" class="absolute inset-0 w-full h-full object-cover opacity-25" />
+    <div class="absolute inset-0 bg-gradient-to-b from-espresso/80 via-espresso/75 to-espresso/90"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-[11px] uppercase tracking-[0.32em] text-gold font-semibold mb-2">THOUGHTFUL HOSPITALITY</p>
+        <h2 class="font-serif-display text-3xl sm:text-5xl text-white font-normal tracking-[0.06em]">
+          MODERN ACCOMMODATION
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Highlight 1 -->
+        <div class="border border-white/15 bg-white/5 backdrop-blur-xs p-7 text-center hover:border-gold transition-colors">
+          <div class="w-14 h-14 mx-auto mb-5 flex items-center justify-center border border-gold/50 text-gold">
+            <i data-lucide="building-2" class="w-6 h-6 stroke-[1.3]"></i>
+          </div>
+          <h3 class="font-serif-display text-2xl text-white mb-2.5">24-Hour Check-In</h3>
+          <p class="text-xs sm:text-sm text-ivory/80 font-light leading-relaxed">
+            Contactless check-in &amp; check-out process at your own convenience.
+          </p>
+        </div>
+
+        <!-- Highlight 2 -->
+        <div class="border border-white/15 bg-white/5 backdrop-blur-xs p-7 text-center hover:border-gold transition-colors">
+          <div class="w-14 h-14 mx-auto mb-5 flex items-center justify-center border border-gold/50 text-gold">
+            <i data-lucide="wifi" class="w-6 h-6 stroke-[1.3]"></i>
+          </div>
+          <h3 class="font-serif-display text-2xl text-white mb-2.5">Free WiFi</h3>
+          <p class="text-xs sm:text-sm text-ivory/80 font-light leading-relaxed">
+            Enjoy complimentary WiFi for seamless connectivity throughout your stay.
+          </p>
+        </div>
+
+        <!-- Highlight 3 -->
+        <div class="border border-white/15 bg-white/5 backdrop-blur-xs p-7 text-center hover:border-gold transition-colors">
+          <div class="w-14 h-14 mx-auto mb-5 flex items-center justify-center border border-gold/50 text-gold">
+            <i data-lucide="bath" class="w-6 h-6 stroke-[1.3]"></i>
+          </div>
+          <h3 class="font-serif-display text-2xl text-white mb-2.5">Essentials</h3>
+          <p class="text-xs sm:text-sm text-ivory/80 font-light leading-relaxed">
+            Fully equipped with towels, linen, soap, shampoo &amp; hair dryer.
+          </p>
+        </div>
+
+        <!-- Highlight 4 -->
+        <div class="border border-white/15 bg-white/5 backdrop-blur-xs p-7 text-center hover:border-gold transition-colors">
+          <div class="w-14 h-14 mx-auto mb-5 flex items-center justify-center border border-gold/50 text-gold">
+            <i data-lucide="sparkles" class="w-6 h-6 stroke-[1.3]"></i>
+          </div>
+          <h3 class="font-serif-display text-2xl text-white mb-2.5">Professional Housekeeping</h3>
+          <p class="text-xs sm:text-sm text-ivory/80 font-light leading-relaxed">
+            Free regular housekeeping? We got you covered!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       6. GUEST TRUST & REVIEW CREDIBILITY BAR (DEMO PLACEHOLDERS)
+       ======================================================================= -->
+  <section class="py-10 bg-sand/60 border-y border-[#DCD5C9]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#CFC7B9]">
+        <div class="py-4 md:py-1 px-6 flex flex-col items-center text-center">
+          <span class="text-xs uppercase tracking-[0.26em] font-semibold text-espresso mb-1">Booking.com</span>
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif-display text-3xl text-espresso font-semibold">4.8 / 5</span>
+            <span class="text-xs uppercase tracking-[0.18em] text-cobalt font-semibold">Fabulous</span>
+          </div>
+          <span class="text-[11px] text-muted font-light mt-0.5">Petaling Jaya Boutique Rating (Demo Placeholder)</span>
+        </div>
+
+        <div class="py-4 md:py-1 px-6 flex flex-col items-center text-center">
+          <span class="text-xs uppercase tracking-[0.26em] font-semibold text-espresso mb-1">Agoda</span>
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif-display text-3xl text-espresso font-semibold">4.9 / 5</span>
+            <span class="text-xs uppercase tracking-[0.18em] text-cobalt font-semibold">Exceptional</span>
+          </div>
+          <span class="text-[11px] text-muted font-light mt-0.5">Seksyen 17 Guest Score (Demo Placeholder)</span>
+        </div>
+
+        <div class="py-4 md:py-1 px-6 flex flex-col items-center text-center">
+          <span class="text-xs uppercase tracking-[0.26em] font-semibold text-espresso mb-1">Tripadvisor</span>
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif-display text-3xl text-espresso font-semibold">4.7 / 5</span>
+            <span class="text-xs uppercase tracking-[0.18em] text-cobalt font-semibold">Very Good</span>
+          </div>
+          <span class="text-[11px] text-muted font-light mt-0.5">Traveler Reviewed (Demo Placeholder)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       7. "OUR ROOMS" COLLECTION (EXACT 4 ROOMS FROM SCREENSHOTS)
+       ======================================================================= -->
+  <section id="rooms" class="py-24 lg:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-cobalt font-semibold mb-3">
+          EXQUISITE &amp; SERENE
+        </p>
+        <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal mb-4">
+          OUR ROOMS
+        </h2>
+        <p class="text-sm text-muted font-light">
+          Thoughtfully appointed in cobalt blue, crisp white linens, and warm timber accents—tailored for solo travelers, couples, and extended stays in Petaling Jaya.
+        </p>
+      </div>
+
+      <!-- Interactive Featured Room Split Carousel -->
+      <div id="featured-room-spotlight" class="mb-16 bg-ivory border border-[#E4DDD3] shadow-[0_18px_45px_rgba(23,19,16,0.05)] grid grid-cols-1 lg:grid-cols-12 overflow-hidden"></div>
+
+      <!-- Complete 4-Room Editorial Directory (Matching Screenshot Layout) -->
+      <div id="our-rooms-list" class="space-y-6"></div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       8. FACILITIES & AMENITIES SECTION
+       ======================================================================= -->
+  <section class="py-24 lg:py-28 bg-ivory border-t border-[#E4DDD3]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-goldDark font-semibold mb-3">
+          COMFORT &amp; CONVENIENCE
+        </p>
+        <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal mb-4">
+          Facilities &amp; Amenities
+        </h2>
+        <p class="text-sm text-muted font-light">
+          Every detail at Ukiyo Hotel is designed around seamless digital access, serene rest, and neighborhood connectivity.
+        </p>
+      </div>
+
+      <div id="facilities-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       9. CINEMATIC HOTEL FILM / VIRTUAL TOUR BANNER
+       ======================================================================= -->
+  <section class="relative h-[440px] sm:h-[520px] w-full overflow-hidden bg-espresso">
+    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=2000&q=85" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=85'" alt="Explore Ukiyo Hotel" class="w-full h-full object-cover object-center scale-105" />
+    <div class="absolute inset-0 bg-espresso/60"></div>
+
+    <div class="relative z-10 h-full max-w-4xl mx-auto px-6 flex flex-col items-center justify-center text-center text-ivory">
+      <p class="text-[11px] uppercase tracking-[0.34em] text-gold font-semibold mb-3">
+        HOTEL SHOWCASE
+      </p>
+      <h2 class="font-serif-display text-4xl sm:text-6xl font-normal mb-4">
+        Explore Ukiyo Hotel
+      </h2>
+      <p class="max-w-xl text-sm sm:text-base text-ivory/85 font-light mb-9">
+        Step inside our cobalt-accented suites, private lanai terraces, and serene interiors in Seksyen 17.
+      </p>
+
+      <button onclick="openModal('video-modal')" aria-label="Play Hotel Video" class="relative group w-20 h-20 flex items-center justify-center rounded-full bg-gold text-espresso transition-transform duration-300 hover:scale-105 cursor-pointer">
+        <span class="absolute inset-0 rounded-full border border-gold animate-pulse-ring"></span>
+        <i data-lucide="play" class="w-7 h-7 fill-espresso ml-1"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       10. CURATED PHOTO GALLERY WITH LIGHTBOX
+       ======================================================================= -->
+  <section class="py-24 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-cobalt font-semibold mb-3">
+            VISUAL ARCHIVE
+          </p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal">
+            Inside Ukiyo Hotel
+          </h2>
+        </div>
+
+        <div id="gallery-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       11. SPECIAL OFFERS & PACKAGES SECTION
+       ======================================================================= -->
+  <section id="offers" class="py-24 lg:py-28 bg-ivory border-t border-[#E4DDD3]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-goldDark font-semibold mb-3">
+          EXCLUSIVE PACKAGES
+        </p>
+        <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal mb-4">
+          Special Stays &amp; Offers
+        </h2>
+        <p class="text-sm text-muted font-light">
+          Tailored rates for weekend escapes, business stays in Petaling Jaya, and extended suite living.
+        </p>
+      </div>
+
+      <div id="offers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       12. LOCATION & PETALING JAYA NEIGHBORHOOD GUIDE
+       ======================================================================= -->
+  <section id="location" class="py-24 lg:py-28 bg-white border-t border-[#E4DDD3]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <p class="text-[11px] uppercase tracking-[0.3em] text-cobalt font-semibold mb-3">
+            WHERE WE ARE
+          </p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal mb-4">
+            Heart of Petaling Jaya
+          </h2>
+          <p class="text-sm text-muted font-light leading-relaxed mb-6">
+            <strong class="font-medium text-espresso">Ukiyo Hotel, Jalan 17/47, Seksyen 17, 46400 Petaling Jaya, Selangor</strong> — Surrounded by beloved local eateries, artisan cafés, Jaya One, and effortless highway connections across Klang Valley.
+          </p>
+
+          <div class="space-y-3.5 border-t border-[#E4DDD3] pt-6 mb-8 text-xs">
+            <div class="flex items-center justify-between border-b border-ivory pb-2.5">
+              <span class="text-espresso font-medium">Seksyen 17 Artisan Cafés &amp; Dining</span>
+              <span class="text-cobalt font-semibold">2 mins walk</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-ivory pb-2.5">
+              <span class="text-espresso font-medium">Jaya One &amp; Columbia Asia Hospital</span>
+              <span class="text-cobalt font-semibold">4 mins drive</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-ivory pb-2.5">
+              <span class="text-espresso font-medium">Universiti Malaya (UM)</span>
+              <span class="text-cobalt font-semibold">6 mins drive</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-ivory pb-2.5">
+              <span class="text-espresso font-medium">1 Utama &amp; Mid Valley Megamall</span>
+              <span class="text-cobalt font-semibold">10–12 mins drive</span>
+            </div>
+            <div class="flex items-center justify-between pb-1">
+              <span class="text-espresso font-medium">Kuala Lumpur International Airport (KLIA)</span>
+              <span class="text-cobalt font-semibold">45 mins drive</span>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?q=Ukiyo+Hotel,+Jalan+17/47,+Seksyen+17,+46400+Petaling+Jaya,+Selangor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 border border-espresso hover:bg-espresso text-espresso hover:text-white text-xs uppercase tracking-[0.22em] font-semibold px-7 py-3.5 transition-colors">
+            <i data-lucide="map-pin" class="w-4 h-4 text-gold"></i>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+
+        <!-- Architectural Vector Map of Seksyen 17, Petaling Jaya -->
+        <div class="lg:col-span-7">
+          <div class="relative h-[380px] sm:h-[440px] w-full bg-sand border border-[#D4CEC4] overflow-hidden">
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+              <rect width="800" height="500" fill="#F4F0E8"/>
+              <line x1="0" y1="140" x2="800" y2="160" stroke="#FFFFFF" stroke-width="14"/>
+              <line x1="0" y1="270" x2="800" y2="255" stroke="#DFD7CA" stroke-width="10"/>
+              <line x1="0" y1="390" x2="800" y2="410" stroke="#FFFFFF" stroke-width="12"/>
+              <line x1="210" y1="0" x2="230" y2="500" stroke="#DFD7CA" stroke-width="10"/>
+              <line x1="410" y1="0" x2="410" y2="500" stroke="#FFFFFF" stroke-width="16"/>
+              <line x1="630" y1="0" x2="600" y2="500" stroke="#DFD7CA" stroke-width="10"/>
+              <rect x="445" y="180" width="130" height="60" fill="#E3DFD7" rx="4"/>
+              <text x="120" y="125" fill="#7D756D" font-size="11" letter-spacing="3" font-family="sans-serif">JALAN UNIVERSITI</text>
+              <text x="455" y="214" fill="#1D3E8A" font-size="11" letter-spacing="2" font-family="sans-serif">SEKSYEN 17 HUB</text>
+              <text x="235" y="375" fill="#7D756D" font-size="11" letter-spacing="3" font-family="sans-serif">JALAN 17/47 • PETALING JAYA</text>
+            </svg>
+
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-espresso text-ivory px-6 py-4 shadow-2xl border border-gold text-center">
+              <div class="w-8 h-8 mx-auto mb-2 rounded-full bg-cobalt text-white flex items-center justify-center border border-gold">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <p class="font-serif-display text-xl tracking-wider">Ukiyo Hotel</p>
+              <p class="text-[10px] uppercase tracking-[0.18em] text-gold">Jalan 17/47, Seksyen 17, PJ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       13. CONTACT US SECTION (EXACT DETAILS FROM SCREENSHOT)
+       ======================================================================= -->
+  <section id="contact" class="py-24 lg:py-28 bg-ivory border-t border-[#E4DDD3]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+        <div class="lg:col-span-5">
+          <p class="text-[11px] uppercase tracking-[0.3em] text-cobalt font-semibold mb-3">
+            GET IN TOUCH
+          </p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl text-espresso font-normal mb-5">
+            Contact Us
+          </h2>
+          <p class="text-sm text-muted font-light leading-relaxed mb-8">
+            Have a question regarding room availability, late contactless check-in, or corporate rates in Petaling Jaya? Reach out directly to our hospitality desk.
+          </p>
+
+          <div class="space-y-5 mb-8">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 border border-[#D4CEC4] bg-white flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4 text-cobalt"></i>
+              </div>
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-goldDark block">Where We Are</span>
+                <span class="text-sm font-medium text-espresso">Ukiyo Hotel, Jalan 17/47, Seksyen 17, 46400 Petaling Jaya, Selangor</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 border border-[#D4CEC4] bg-white flex items-center justify-center shrink-0">
+                <i data-lucide="mail" class="w-4 h-4 text-cobalt"></i>
+              </div>
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-goldDark block">Email Us</span>
+                <a href="mailto:yduckbnb@gmail.com" class="text-sm font-medium text-espresso hover:text-cobalt transition-colors">yduckbnb@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 border border-[#D4CEC4] bg-white flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-4 h-4 text-cobalt"></i>
+              </div>
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-goldDark block">Call / WhatsApp</span>
+                <a href="tel:+60102776996" class="text-sm font-medium text-espresso hover:text-cobalt transition-colors">+6010 277 6996</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/60102776996?text=Hello%20Ukiyo%20Hotel%2C%20I%20would%20like%20to%20inquire%20about%20a%20room%20reservation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-espresso hover:bg-cobalt text-ivory text-xs uppercase tracking-[0.2em] font-semibold px-7 py-4 transition-colors">
+            <i data-lucide="message-square" class="w-4 h-4 text-gold"></i>
+            <span>Chat on WhatsApp (+6010 277 6996)</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 bg-white border border-[#E4DDD3] p-7 sm:p-10">
+          <div id="contact-success-box" class="hidden py-12 text-center">
+            <i data-lucide="check-circle-2" class="w-12 h-12 text-cobalt mx-auto mb-4 stroke-[1.25]"></i>
+            <h3 class="font-serif-display text-3xl text-espresso mb-2">Inquiry Sent</h3>
+            <p id="contact-success-text" class="text-sm text-muted max-w-md mx-auto mb-6"></p>
+            <button onclick="resetContactForm()" class="text-xs uppercase tracking-[0.2em] text-cobalt font-semibold border-b border-cobalt pb-1 cursor-pointer">
+              Send Another Message
+            </button>
+          </div>
+
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+            <h3 class="font-serif-display text-2xl sm:text-3xl text-espresso mb-2">Send Us a Message</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-2">Full Name *</label>
+                <input type="text" id="contact-name" required placeholder="Your full name" class="w-full border border-[#E4DDD3] focus:border-cobalt px-4 py-3 text-sm bg-ivory/50 focus:bg-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-2">Email Address *</label>
+                <input type="email" id="contact-email" required placeholder="you@example.com" class="w-full border border-[#E4DDD3] focus:border-cobalt px-4 py-3 text-sm bg-ivory/50 focus:bg-white focus:outline-none" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-2">Phone Number</label>
+                <input type="tel" id="contact-phone" placeholder="+60 12-345 6789" class="w-full border border-[#E4DDD3] focus:border-cobalt px-4 py-3 text-sm bg-ivory/50 focus:bg-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-2">Room Preference</label>
+                <select id="contact-subject" class="w-full border border-[#E4DDD3] focus:border-cobalt px-4 py-3 text-sm bg-ivory/50 focus:bg-white focus:outline-none">
+                  <option>Standard Twin Room</option>
+                  <option>Standard Queen Room</option>
+                  <option>Deluxe Room</option>
+                  <option>Executive Suite</option>
+                  <option>General &amp; Long-Stay Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-2">Message *</label>
+              <textarea id="contact-message" rows="4" required placeholder="Tell us about your check-in dates or special requests..." class="w-full border border-[#E4DDD3] focus:border-cobalt px-4 py-3 text-sm bg-ivory/50 focus:bg-white focus:outline-none"></textarea>
+            </div>
+
+            <button type="submit" class="inline-flex items-center gap-3 bg-gold hover:bg-goldDark text-espresso font-semibold text-xs uppercase tracking-[0.22em] px-8 py-4 transition-colors cursor-pointer">
+              <span>Send Message</span>
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       14. DARK FOOTER (EXACT SCREENSHOT FOOTER INFORMATION)
+       ======================================================================= -->
+  <footer class="bg-[#0E0C0B] text-ivory pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div>
+          <span class="font-serif-display block text-2xl tracking-[0.18em] font-semibold text-white mb-2">
+            Ukiyo <span class="text-xs font-sans font-light tracking-[0.26em] uppercase text-gold">Hotel</span>
+          </span>
+          <p class="text-xs text-ivory/65 font-light leading-relaxed max-w-xs">
+            Formerly known as Lisa de Inn — a modern boutique sanctuary nestled in the vibrant heart of Seksyen 17, Petaling Jaya, Malaysia.
+          </p>
+        </div>
+
+        <!-- Where We Are (Exact Screenshot Text) -->
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-3">Where We Are:</h4>
+          <p class="text-xs sm:text-sm text-ivory/85 font-light leading-relaxed">
+            Ukiyo Hotel, Jalan 17/47, Seksyen 17,<br />
+            46400 Petaling Jaya, Selangor
+          </p>
+        </div>
+
+        <!-- Contact Us (Exact Screenshot Text) -->
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-3">Contact Us:</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-ivory/85 font-light">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0"></i>
+              <a href="mailto:yduckbnb@gmail.com" class="hover:text-gold transition-colors">yduckbnb@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-gold shrink-0"></i>
+              <a href="tel:+60102776996" class="hover:text-gold transition-colors">+6010 277 6996</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Exact Screenshot Copyright Line -->
+      <div class="pt-8 text-center text-[11px] text-ivory/60 tracking-wide">
+        Copyright © 2023 Ukiyo Hotel. Developed by Garganto
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       MODALS (ROOM DETAILS, BOOKING CONFIRMATION, STORY, VIDEO, LIGHTBOX)
+       ======================================================================= -->
+  <div id="room-details-modal" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm items-center justify-center p-4 sm:p-6 overflow-y-auto">
+    <div id="room-details-content" class="bg-white max-w-4xl w-full border border-[#E4DDD3] shadow-2xl overflow-hidden my-auto animate-fade-up"></div>
+  </div>
+
+  <div id="booking-modal" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm items-center justify-center p-4 sm:p-6 overflow-y-auto">
+    <div class="bg-white max-w-2xl w-full border border-[#E4DDD3] shadow-2xl overflow-hidden my-auto animate-fade-up">
+      <div class="bg-espresso text-ivory px-6 py-5 flex items-center justify-between">
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.25em] text-gold">UKIYO HOTEL RESERVATION</p>
+          <h3 id="booking-modal-title" class="font-serif-display text-2xl sm:text-3xl"></h3>
+        </div>
+        <button onclick="closeModal('booking-modal')" aria-label="Close" class="p-2 border border-white/20 hover:border-gold text-white cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="booking-modal-body" class="p-6 sm:p-8 max-h-[82vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <div id="story-modal" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm items-center justify-center p-4 sm:p-6 overflow-y-auto">
+    <div class="bg-white max-w-2xl w-full border border-[#E4DDD3] p-7 sm:p-10 relative animate-fade-up my-auto">
+      <button onclick="closeModal('story-modal')" aria-label="Close" class="absolute top-5 right-5 p-2 border border-[#E4DDD3] hover:border-espresso cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <p class="text-[10px] uppercase tracking-[0.3em] text-cobalt font-semibold mb-2">FORMERLY LISA DE INN</p>
+      <h3 class="font-serif-display text-3xl sm:text-4xl text-espresso mb-4">The Spirit of Ukiyo in Petaling Jaya</h3>
+      <div class="w-12 h-[1px] bg-gold mb-5"></div>
+      <div class="space-y-4 text-sm text-muted font-light leading-relaxed">
+        <p>Welcome to Ukiyo Hotel, a captivating oasis nestled in the vibrant heart of Petaling Jaya, Malaysia. Formerly known as Lisa de Inn, our hotel has undergone a remarkable transformation to embrace the profound essence of “ukiyo,” a Japanese term that gracefully encapsulates the transient and ever-evolving nature of life.</p>
+        <p>Situated at the crossroads of Petaling Jaya’s rich heritage and dynamic growth, Ukiyo Hotel invites you to embark on a journey where tradition seamlessly intertwines with modernity.</p>
+        <p>Every room blends deep royal cobalt accents, warm wood cabinetry, and crisp hotel linens with effortless 24-hour contactless check-in and complimentary high-speed WiFi.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="video-modal" class="hidden fixed inset-0 z-50 bg-espresso/95 backdrop-blur-md items-center justify-center p-4 sm:p-8">
+    <div class="max-w-5xl w-full bg-espresso border border-white/15 overflow-hidden animate-fade-up">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 text-ivory">
+        <div class="flex items-center gap-3">
+          <span class="w-2 h-2 rounded-full bg-gold"></span>
+          <span class="text-xs uppercase tracking-[0.24em]">UKIYO HOTEL — PETALING JAYA TOUR</span>
+        </div>
+        <button onclick="closeModal('video-modal')" aria-label="Close" class="p-1.5 border border-white/20 hover:border-gold text-white cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="relative aspect-video bg-black overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=2000&q=85" alt="Ukiyo Hotel Showcase" class="w-full h-full object-cover animate-ken-burns opacity-80" />
+        <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-espresso/40 flex flex-col items-center justify-center text-center p-6">
+          <p class="text-[11px] uppercase tracking-[0.34em] text-gold mb-3">SEKSYEN 17 • PETALING JAYA</p>
+          <h4 class="font-serif-display text-3xl sm:text-5xl text-white mb-4">“Tradition Intertwined With Modernity”</h4>
+          <p class="max-w-lg text-xs sm:text-sm text-white/80 font-light mb-6">
+            Editable Video Showcase Placeholder — Connect your hotel tour video URL here.
+          </p>
+          <button onclick="closeModal('video-modal'); openBookingModal('executive');" class="bg-gold text-espresso font-semibold text-xs uppercase tracking-[0.22em] px-7 py-3.5 cursor-pointer">
+            Book Executive Suite
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-espresso/95 backdrop-blur-md items-center justify-center p-4 sm:p-8">
+    <button onclick="closeModal('lightbox-modal')" aria-label="Close" class="absolute top-6 right-6 z-20 p-2.5 border border-white/25 hover:border-gold text-white cursor-pointer">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <button onclick="navigateLightbox(-1)" aria-label="Previous" class="absolute left-4 sm:left-8 z-20 p-3 border border-white/25 hover:border-gold text-white cursor-pointer">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <div id="lightbox-content" class="max-w-5xl w-full text-center"></div>
+    <button onclick="navigateLightbox(1)" aria-label="Next" class="absolute right-4 sm:right-8 z-20 p-3 border border-white/25 hover:border-gold text-white cursor-pointer">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+  <!-- =======================================================================
+       VANILLA JAVASCRIPT APPLICATION LOGIC
+       ======================================================================= -->
+  <script>
+    const FALLBACK_IMG = 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=85';
+
+    const HERO_SLIDES = [
+      {
+        image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=2000&q=85',
+        eyebrow: 'SEKSYEN 17 • PETALING JAYA, SELANGOR',
+        title: 'UKIYO HOTEL',
+        subtitle: 'Allow us to be your home away from home — a captivating sanctuary where Petaling Jaya’s rich heritage seamlessly intertwines with contemporary serenity.'
+      },
+      {
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=2000&q=85',
+        eyebrow: 'FORMERLY LISA DE INN • REIMAGINED',
+        title: 'SERENE MODERNITY',
+        subtitle: 'Thoughtfully designed spaces, cobalt architectural accents, and 24-hour contactless hospitality in the heart of Petaling Jaya.'
+      },
+      {
+        image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=2000&q=85',
+        eyebrow: 'EXECUTIVE SUITES & PRIVATE LANAI',
+        title: 'THE ART OF REST',
+        subtitle: 'Experience the transient beauty of the here and now with spacious living areas, kitchenettes, and tranquil comfort.'
+      }
+    ];
+
+    // Exact 4 Rooms from the User's Screenshots
+    const ROOMS_DATA = [
+      {
+        id: 'standard-twin',
+        name: 'Standard Twin Room',
+        tagline: 'Cozy Twin Sanctuary',
+        price: 138,
+        currency: 'MYR',
+        occupancy: '1 – 2 Persons',
+        bed: 'Single Bed (Twin)',
+        size: '102 sq ft – 137 sq ft',
+        extras: ['24-Hour Contactless Check-In', 'Complimentary High-Speed WiFi'],
+        image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1400&q=85',
+        gallery: [
+          'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1400&q=85',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85'
+        ],
+        description: 'Discover cozy comfort in our inviting twin room, featuring two single beds for a restful stay.',
+        amenities: ['Two Comfortable Single Beds', 'Complimentary High-Speed WiFi', 'Air Conditioning', 'Flat-Screen Smart TV', 'Fresh Towels & Crisp Linen', 'Soap, Shampoo & Hair Dryer', '24-Hour Contactless Check-In', 'Regular Housekeeping']
+      },
+      {
+        id: 'standard-queen',
+        name: 'Standard Queen Room',
+        tagline: 'Bright & Charming Retreat',
+        price: 158,
+        currency: 'MYR',
+        occupancy: '1 – 2 Person',
+        bed: 'Queen bed',
+        size: '107 sq ft – 210 sq ft',
+        extras: ['24-Hour Contactless Check-In', 'Complimentary High-Speed WiFi'],
+        image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=85',
+        gallery: [
+          'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=85',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85'
+        ],
+        description: 'Basque in our bright and charming double room, designed to ensure solace.',
+        amenities: ['Plush Queen Bed', 'Complimentary High-Speed WiFi', 'Air Conditioning', 'Flat-Screen Smart TV', 'Fresh Towels & Crisp Linen', 'Soap, Shampoo & Hair Dryer', '24-Hour Contactless Check-In', 'Regular Housekeeping']
+      },
+      {
+        id: 'deluxe',
+        name: 'Deluxe Room',
+        tagline: 'Kitchenette & Living Area',
+        price: 218,
+        currency: 'MYR',
+        occupancy: '1 – 2 Person',
+        bed: 'Queen Bed',
+        size: '313 sq ft – 360 sq ft',
+        extras: ['Kitchenette', 'Living Area'],
+        image: 'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1400&q=85',
+        gallery: [
+          'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1400&q=85',
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85'
+        ],
+        description: 'Indulge in our meticulously designed deluxe room, thoughtfully equipped to elevate your experience.',
+        amenities: ['Plush Queen Bed', 'Private Kitchenette & Mini Fridge', 'Dedicated Living Area', 'Complimentary High-Speed WiFi', 'Air Conditioning & Smart TV', 'Electric Kettle & Coffee/Tea Set', 'Towels, Linen, Soap, Shampoo & Hair Dryer', '24-Hour Contactless Check-In']
+      },
+      {
+        id: 'executive',
+        name: 'Executive Suite',
+        tagline: 'Private Lanai & Living Room',
+        price: 268,
+        currency: 'MYR',
+        occupancy: '1 – 3 Person',
+        bed: 'Queen Bed',
+        size: '313 sq ft – 360 sq ft',
+        extras: ['Lanai', 'Living Room'],
+        image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1400&q=85',
+        gallery: [
+          'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1400&q=85',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85'
+        ],
+        description: 'Enjoy the epitome of indulgence in our spacious executive suite – a luxurious and quaint haven designed to redefine your stay.',
+        amenities: ['Spacious Queen Bed', 'Private Lanai Veranda', 'Separate Living Room Salon', 'Complimentary High-Speed WiFi', 'Smart TV & Air Conditioning', 'Electric Kettle & Refreshment Bar', 'Towels, Linen, Soap, Shampoo & Hair Dryer', 'Free Regular Housekeeping']
+      }
+    ];
+
+    const FACILITIES_DATA = [
+      { icon: 'building-2', title: '24-HOUR CHECK-IN', desc: 'Seamless contactless check-in & check-out process at your own convenience.' },
+      { icon: 'wifi', title: 'COMPLIMENTARY WIFI', desc: 'High-speed wireless internet access across all guest rooms and lounges.' },
+      { icon: 'bath', title: 'BATHROOM ESSENTIALS', desc: 'Fully equipped with fresh towels, linen, soap, shampoo & hair dryer.' },
+      { icon: 'sparkles', title: 'HOUSEKEEPING', desc: 'Complimentary regular housekeeping to keep your sanctuary spotless.' },
+      { icon: 'utensils', title: 'IN-ROOM KITCHENETTE', desc: 'Available in Deluxe Rooms with mini-fridge, electric kettle, and pantry counter.' },
+      { icon: 'sun', title: 'PRIVATE LANAI', desc: 'Enjoy airy relaxation in our Executive Suites featuring a private lanai.' },
+      { icon: 'map-pin', title: 'SEKSYEN 17 HUB', desc: 'Steps away from Petaling Jaya’s best local dining, cafes, and markets.' },
+      { icon: 'phone-call', title: 'DIRECT SUPPORT', desc: 'Responsive guest assistance via phone and WhatsApp (+6010 277 6996).' }
+    ];
+
+    const GALLERY_DATA = [
+      { category: 'Rooms', title: 'Standard Queen Room', subtitle: 'Cobalt blue feature wall & plush bedding', image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Suites', title: 'Executive Suite Living Area', subtitle: 'Spacious layout with private lanai', image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Details', title: 'Deluxe Room Kitchenette & Pantry', subtitle: 'Warm oak cabinetry, electric kettle & mini fridge', image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Rooms', title: 'Standard Twin Room', subtitle: 'Two single beds designed for restful comfort', image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Details', title: 'Boutique Wardrobe & Tea Corner', subtitle: 'Curated local artwork & bathrobes', image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Suites', title: 'Deluxe Room Bedroom', subtitle: '313–360 sq ft of modern tranquility', image: 'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Details', title: 'En-Suite Bath & Essentials', subtitle: 'Equipped with fresh towels, soap, shampoo & hair dryer', image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85' },
+      { category: 'Rooms', title: 'Evening Ambient Lighting', subtitle: 'Warm bedside sconces & serene atmosphere', image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85' }
+    ];
+
+    const OFFERS_DATA = [
+      {
+        badge: 'DIRECT BOOKING PRIVILEGE',
+        title: 'Petaling Jaya Weekend Stay',
+        subtitle: '2 Nights in Deluxe Room',
+        desc: 'Enjoy our spacious Deluxe Room with Kitchenette and Living Area, complimentary high-speed WiFi, and flexible contactless check-in.',
+        roomId: 'deluxe',
+        image: 'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        badge: 'EXECUTIVE INDULGENCE',
+        title: 'Executive Lanai Retreat',
+        subtitle: 'Spacious Living Room & Lanai',
+        desc: 'Experience the epitome of indulgence in our Executive Suite for up to 3 guests with regular housekeeping and priority support.',
+        roomId: 'executive',
+        image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        badge: 'EXTENDED STAY RATE',
+        title: 'Work & Stay in Seksyen 17',
+        subtitle: '7+ Nights Special Quote',
+        desc: 'Ideal for business travelers and academics visiting Universiti Malaya or PJ hubs. Request a custom long-stay quote today.',
+        roomId: 'standard-queen',
+        image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85'
+      }
+    ];
+
+    let currentHeroIdx = 0;
+    let spotlightRoomIdx = 2; // Default Deluxe Room
+    let currentGalleryFilter = 'All';
+    let currentLightboxIdx = 0;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initDates();
+      renderHeroSlides();
+      renderFeaturedSpotlight();
+      renderOurRoomsList();
+      renderFacilities();
+      renderGalleryFilters();
+      renderGalleryGrid();
+      renderOffers();
+      lucide.createIcons();
+
+      setInterval(() => changeHeroSlide(1), 7500);
+    });
+
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('main-header');
+      const crestU = document.getElementById('crest-u');
+      const brandSub = document.getElementById('brand-sub');
+      if (window.scrollY > 60) {
+        header.classList.remove('bg-gradient-to-b', 'from-espresso/85', 'via-espresso/45', 'to-transparent', 'text-ivory', 'py-5');
+        header.classList.add('bg-ivory/95', 'backdrop-blur-md', 'text-espresso', 'shadow-[0_4px_30px_rgba(23,19,16,0.06)]', 'border-b', 'border-[#E4DDD3]', 'py-3.5');
+        crestU.setAttribute('fill', '#171310');
+        brandSub.classList.remove('text-[#E5D3B3]');
+        brandSub.classList.add('text-cobalt');
+      } else {
+        header.classList.add('bg-gradient-to-b', 'from-espresso/85', 'via-espresso/45', 'to-transparent', 'text-ivory', 'py-5');
+        header.classList.remove('bg-ivory/95', 'backdrop-blur-md', 'text-espresso', 'shadow-[0_4px_30px_rgba(23,19,16,0.06)]', 'border-b', 'border-[#E4DDD3]', 'py-3.5');
+        crestU.setAttribute('fill', '#FAF7F2');
+        brandSub.classList.add('text-[#E5D3B3]');
+        brandSub.classList.remove('text-cobalt');
+      }
+    }, { passive: true });
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-drawer').classList.add('hidden');
+    }
+
+    function initDates() {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const checkout = new Date();
+      checkout.setDate(checkout.getDate() + 3);
+
+      const inStr = tomorrow.toISOString().split('T')[0];
+      const outStr = checkout.toISOString().split('T')[0];
+
+      const inEl = document.getElementById('bar-checkin');
+      const outEl = document.getElementById('bar-checkout');
+      inEl.value = inStr;
+      inEl.min = inStr;
+      outEl.value = outStr;
+      outEl.min = inStr;
+
+      inEl.addEventListener('change', () => {
+        if (outEl.value <= inEl.value) {
+          const next = new Date(inEl.value);
+          next.setDate(next.getDate() + 1);
+          outEl.value = next.toISOString().split('T')[0];
+        }
+        outEl.min = inEl.value;
+      });
+    }
+
+    function calculateNights() {
+      const start = new Date(document.getElementById('bar-checkin').value);
+      const end = new Date(document.getElementById('bar-checkout').value);
+      const diff = Math.round((end - start) / (1000 * 60 * 60 * 24));
+      return diff > 0 ? diff : 1;
+    }
+
+    // Hero Slider
+    function renderHeroSlides() {
+      const container = document.getElementById('hero-slides-container');
+      const dots = document.getElementById('hero-dots');
+
+      container.innerHTML = HERO_SLIDES.map((slide, idx) => `
+        <div class="absolute inset-0 transition-opacity duration-1000 ease-in-out ${idx === currentHeroIdx ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'}">
+          <img src="${slide.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${slide.title}" class="w-full h-full object-cover object-center ${idx === currentHeroIdx ? 'animate-ken-burns' : ''}" />
+          <div class="absolute inset-0 bg-gradient-to-b from-espresso/65 via-espresso/45 to-espresso/85"></div>
+        </div>
+      `).join('');
+
+      dots.innerHTML = HERO_SLIDES.map((_, idx) => `
+        <button onclick="setHeroSlide(${idx})" aria-label="Slide ${idx + 1}" class="h-[2px] transition-all duration-500 cursor-pointer ${idx === currentHeroIdx ? 'w-10 bg-gold' : 'w-5 bg-white/40 hover:bg-white/70'}"></button>
+      `).join('');
+
+      document.getElementById('hero-eyebrow').textContent = HERO_SLIDES[currentHeroIdx].eyebrow;
+      document.getElementById('hero-title').textContent = HERO_SLIDES[currentHeroIdx].title;
+      document.getElementById('hero-subtitle').textContent = HERO_SLIDES[currentHeroIdx].subtitle;
+    }
+
+    function changeHeroSlide(dir) {
+      currentHeroIdx = (currentHeroIdx + dir + HERO_SLIDES.length) % HERO_SLIDES.length;
+      renderHeroSlides();
+    }
+    function setHeroSlide(idx) {
+      currentHeroIdx = idx;
+      renderHeroSlides();
+    }
+
+    // Quote Bar Submission
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const checkIn = document.getElementById('bar-checkin').value;
+      const checkOut = document.getElementById('bar-checkout').value;
+      const roomId = document.getElementById('bar-room').value;
+      const phone = document.getElementById('bar-phone').value;
+      const room = ROOMS_DATA.find(r => r.id === roomId) || ROOMS_DATA[2];
+      const nights = calculateNights();
+      const total = room.price * nights;
+
+      const fb = document.getElementById('quote-feedback');
+      const fbText = document.getElementById('quote-feedback-text');
+      fbText.innerHTML = `
+        <strong class="text-cobalt uppercase tracking-wider text-xs block mb-1">Quote Ready • ${room.name}</strong>
+        <span>${checkIn} to ${checkOut} (${nights} ${nights === 1 ? 'Night' : 'Nights'}) • Estimated Rate: <strong>MYR ${total.toLocaleString()}</strong> (MYR ${room.price}/night). Confirmation SMS/WhatsApp logged for <strong>${phone}</strong>.</span>
+      `;
+      fb.classList.remove('hidden');
+    }
+
+    function proceedToFullBookingFromBar() {
+      const roomId = document.getElementById('bar-room').value;
+      openBookingModal(roomId);
+    }
+
+    // Featured Room Split Carousel
+    function selectSpotlightRoom(idx) {
+      spotlightRoomIdx = idx;
+      renderFeaturedSpotlight();
+    }
+
+    function renderFeaturedSpotlight() {
+      const room = ROOMS_DATA[spotlightRoomIdx];
+      document.getElementById('featured-room-spotlight').innerHTML = `
+        <div class="lg:col-span-7 relative h-[320px] sm:h-[440px] lg:h-[500px] overflow-hidden group bg-espresso">
+          <img src="${room.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${room.name}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-transparent"></div>
+          <div class="absolute top-5 left-5 bg-espresso/85 text-ivory px-4 py-1.5 text-[10px] uppercase tracking-[0.24em]">
+            0${spotlightRoomIdx + 1} / 0${ROOMS_DATA.length} • FEATURED SUITE
+          </div>
+          <div class="absolute bottom-5 right-5 flex items-center gap-2">
+            <button onclick="selectSpotlightRoom((spotlightRoomIdx - 1 + ROOMS_DATA.length) % ROOMS_DATA.length)" aria-label="Previous" class="w-11 h-11 bg-espresso/85 hover:bg-gold text-white hover:text-espresso flex items-center justify-center transition-colors cursor-pointer">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button onclick="selectSpotlightRoom((spotlightRoomIdx + 1) % ROOMS_DATA.length)" aria-label="Next" class="w-11 h-11 bg-espresso/85 hover:bg-gold text-white hover:text-espresso flex items-center justify-center transition-colors cursor-pointer">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <span class="text-[11px] uppercase tracking-[0.24em] text-cobalt font-semibold">${room.tagline}</span>
+              <div class="text-right">
+                <span class="text-[10px] text-muted block">From</span>
+                <span class="font-serif-display text-3xl text-espresso font-semibold">MYR ${room.price}</span>
+                <span class="text-xs text-muted"> / night</span>
+              </div>
+            </div>
+
+            <h3 class="font-serif-display text-3xl sm:text-4xl text-espresso mb-4">${room.name}</h3>
+            <p class="text-sm text-muted font-light leading-relaxed mb-6">${room.description}</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 py-5 border-y border-[#E4DDD3] text-xs text-espresso mb-7">
+              <div class="flex items-center gap-2.5"><i data-lucide="users" class="w-4 h-4 text-cobalt shrink-0"></i><span>${room.occupancy}</span></div>
+              <div class="flex items-center gap-2.5"><i data-lucide="bed-double" class="w-4 h-4 text-cobalt shrink-0"></i><span>${room.bed}</span></div>
+              <div class="flex items-center gap-2.5"><i data-lucide="maximize-2" class="w-4 h-4 text-cobalt shrink-0"></i><span>${room.size}</span></div>
+              ${room.extras.map(ex => `<div class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-goldDark shrink-0"></i><span>${ex}</span></div>`).join('')}
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <button onclick="openBookingModal('${room.id}')" class="flex-1 bg-gold hover:bg-goldDark text-espresso font-semibold text-xs uppercase tracking-[0.2em] py-4 px-6 transition-colors cursor-pointer">
+              BOOK NOW
+            </button>
+            <button onclick="openRoomDetailsModal('${room.id}')" class="flex-1 border border-espresso hover:bg-espresso text-espresso hover:text-white font-semibold text-xs uppercase tracking-[0.2em] py-4 px-6 transition-colors cursor-pointer">
+              VIEW ROOM
+            </button>
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    // Complete 4-Room Editorial List (Matching Screenshot Structure)
+    function renderOurRoomsList() {
+      document.getElementById('our-rooms-list').innerHTML = ROOMS_DATA.map((room, idx) => `
+        <div class="group bg-ivory/60 hover:bg-white border border-[#E4DDD3] hover:border-gold p-5 sm:p-7 transition-all duration-300 flex flex-col md:flex-row items-start md:items-center gap-6 lg:gap-10">
+          <!-- Room Thumbnail -->
+          <div onclick="openRoomDetailsModal('${room.id}')" class="w-full md:w-72 h-48 overflow-hidden shrink-0 cursor-pointer relative">
+            <img src="${room.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${room.name}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute bottom-2.5 left-2.5 bg-espresso/85 text-ivory text-[10px] uppercase tracking-[0.2em] px-2.5 py-1">
+              MYR ${room.price} / night
+            </span>
+          </div>
+
+          <!-- Room Details -->
+          <div class="flex-1">
+            <h3 class="font-serif-display text-2xl sm:text-3xl text-espresso mb-2">${room.name}</h3>
+            <p class="text-xs sm:text-sm text-muted font-light leading-relaxed mb-4 max-w-2xl">
+              ${room.description}
+            </p>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-espresso">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-cobalt"></i> ${room.occupancy}</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-cobalt"></i> ${room.bed}</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-cobalt"></i> ${room.size}</span>
+              ${room.extras.map(ex => `<span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-goldDark"></i> ${ex}</span>`).join('')}
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="w-full md:w-auto flex sm:flex-row md:flex-col gap-3 shrink-0">
+            <button onclick="openBookingModal('${room.id}')" class="flex-1 md:w-44 border border-espresso bg-white hover:bg-espresso text-espresso hover:text-white font-semibold text-[11px] uppercase tracking-[0.22em] py-3.5 px-6 rounded-full transition-colors cursor-pointer">
+              BOOK NOW
+            </button>
+            <button onclick="openRoomDetailsModal('${room.id}')" class="flex-1 md:w-44 text-[11px] uppercase tracking-[0.2em] text-muted hover:text-cobalt font-medium py-2 text-center cursor-pointer">
+              Room Details →
+            </button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // Room Details Modal
+    function openRoomDetailsModal(roomId, photoIdx = 0) {
+      const room = ROOMS_DATA.find(r => r.id === roomId) || ROOMS_DATA[0];
+      document.getElementById('room-details-content').innerHTML = `
+        <div class="flex items-center justify-between px-6 py-4 border-b border-[#E4DDD3] bg-ivory">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.24em] text-cobalt font-semibold block">${room.tagline}</span>
+            <h3 class="font-serif-display text-2xl sm:text-3xl text-espresso">${room.name}</h3>
+          </div>
+          <button onclick="closeModal('room-details-modal')" aria-label="Close" class="p-2 border border-[#E4DDD3] hover:border-espresso text-espresso cursor-pointer">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <div class="max-h-[82vh] overflow-y-auto">
+          <div class="relative h-64 sm:h-96 bg-espresso">
+            <img src="${room.gallery[photoIdx]}" onerror="this.src='${FALLBACK_IMG}'" alt="${room.name}" class="w-full h-full object-cover" />
+            <div class="absolute bottom-4 left-4 flex gap-2">
+              ${room.gallery.map((img, idx) => `
+                <button onclick="openRoomDetailsModal('${room.id}', ${idx})" class="w-16 h-11 border-2 overflow-hidden transition-all cursor-pointer ${photoIdx === idx ? 'border-gold scale-105' : 'border-white/50 opacity-75'}">
+                  <img src="${img}" alt="Thumbnail" class="w-full h-full object-cover" />
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pb-6 mb-6 border-b border-[#E4DDD3] text-xs">
+              <div><span class="text-goldDark uppercase tracking-wider block text-[10px]">Room Size</span><span class="font-semibold text-espresso">${room.size}</span></div>
+              <div><span class="text-goldDark uppercase tracking-wider block text-[10px]">Bed Type</span><span class="font-semibold text-espresso">${room.bed}</span></div>
+              <div><span class="text-goldDark uppercase tracking-wider block text-[10px]">Occupancy</span><span class="font-semibold text-espresso">${room.occupancy}</span></div>
+              <div><span class="text-goldDark uppercase tracking-wider block text-[10px]">Nightly Rate</span><span class="font-serif-display text-xl font-semibold text-espresso">MYR ${room.price}</span></div>
+            </div>
+
+            <p class="text-sm text-muted font-light leading-relaxed mb-6">${room.description}</p>
+
+            <h4 class="text-xs uppercase tracking-[0.22em] font-semibold text-espresso mb-4">Included Amenities &amp; Features</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-8">
+              ${room.amenities.map(a => `
+                <div class="flex items-center gap-2.5 text-xs text-muted">
+                  <i data-lucide="check" class="w-4 h-4 text-cobalt shrink-0"></i>
+                  <span>${a}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-[#E4DDD3]">
+              <div>
+                <span class="text-xs text-muted block">Best Available Direct Rate</span>
+                <span class="font-serif-display text-3xl text-espresso font-semibold">MYR ${room.price}</span>
+                <span class="text-xs text-muted"> / night</span>
+              </div>
+              <button onclick="closeModal('room-details-modal'); openBookingModal('${room.id}');" class="w-full sm:w-auto bg-gold hover:bg-goldDark text-espresso font-semibold text-xs uppercase tracking-[0.22em] px-8 py-4 transition-colors cursor-pointer">
+                BOOK NOW
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+      openModal('room-details-modal');
+      lucide.createIcons();
+    }
+
+    // Direct Booking Modal
+    function openBookingModal(roomId) {
+      const room = ROOMS_DATA.find(r => r.id === roomId) || ROOMS_DATA[2];
+      const checkIn = document.getElementById('bar-checkin').value;
+      const checkOut = document.getElementById('bar-checkout').value;
+      const phone = document.getElementById('bar-phone').value;
+      const nights = calculateNights();
+      const total = room.price * nights;
+
+      document.getElementById('booking-modal-title').textContent = room.name;
+      document.getElementById('booking-modal-body').innerHTML = `
+        <form onsubmit="confirmBookingSubmission(event, '${room.name}')" class="space-y-5">
+          <div class="bg-ivory border border-[#E4DDD3] p-4 flex flex-col sm:flex-row justify-between gap-4 text-xs">
+            <div>
+              <span class="text-goldDark uppercase tracking-wider block text-[10px]">Selected Dates &amp; Room</span>
+              <span class="font-semibold text-espresso block mt-0.5">${checkIn} → ${checkOut} (${nights} ${nights === 1 ? 'Night' : 'Nights'})</span>
+              <span class="text-muted">${room.size} • ${room.bed} • ${room.occupancy}</span>
+            </div>
+            <div class="sm:text-right">
+              <span class="text-goldDark uppercase tracking-wider block text-[10px]">Total Stay Estimate</span>
+              <span class="font-serif-display text-2xl font-semibold text-espresso">MYR ${total.toLocaleString()}</span>
+              <span class="block text-[10px] text-muted">24-Hour Contactless Check-In Included</span>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-1.5">Room Category</label>
+            <select onchange="openBookingModal(this.value)" class="w-full border border-[#E4DDD3] px-4 py-3 text-sm bg-white focus:border-cobalt focus:outline-none">
+              ${ROOMS_DATA.map(r => `<option value="${r.id}" ${r.id === room.id ? 'selected' : ''}>${r.name} — MYR ${r.price}/night</option>`).join('')}
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-1.5">Full Name *</label>
+              <input type="text" id="bk-name" required placeholder="Your full name" class="w-full border border-[#E4DDD3] px-4 py-3 text-sm focus:border-cobalt focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-1.5">Phone / WhatsApp *</label>
+              <input type="tel" id="bk-phone" required value="${phone}" placeholder="+60 10-277 6996" class="w-full border border-[#E4DDD3] px-4 py-3 text-sm focus:border-cobalt focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-1.5">Email Address *</label>
+            <input type="email" id="bk-email" required placeholder="guest@domain.com" class="w-full border border-[#E4DDD3] px-4 py-3 text-sm focus:border-cobalt focus:outline-none" />
+          </div>
+
+          <div>
+            <label class="block text-[10px] uppercase tracking-[0.2em] text-muted mb-1.5">Arrival Time &amp; Special Notes</label>
+            <textarea rows="2" placeholder="Estimated arrival time for contactless check-in instructions..." class="w-full border border-[#E4DDD3] px-4 py-2.5 text-sm focus:border-cobalt focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-gold hover:bg-goldDark text-espresso font-semibold text-xs uppercase tracking-[0.22em] py-4 transition-colors cursor-pointer">
+            Confirm Reservation
+          </button>
+        </form>
+      `;
+      openModal('booking-modal');
+    }
+
+    function confirmBookingSubmission(e, roomName) {
+      e.preventDefault();
+      const name = document.getElementById('bk-name').value;
+      const email = document.getElementById('bk-email').value;
+      const ref = Math.floor(100000 + Math.random() * 900000);
+
+      document.getElementById('booking-modal-body').innerHTML = `
+        <div class="py-8 text-center">
+          <i data-lucide="check-circle-2" class="w-14 h-14 text-cobalt mx-auto mb-4 stroke-[1.25]"></i>
+          <p class="text-[11px] uppercase tracking-[0.26em] text-goldDark font-semibold mb-2">RESERVATION REQUEST CONFIRMED • #UK-${ref}</p>
+          <h4 class="font-serif-display text-3xl text-espresso mb-3">Thank You, ${name}</h4>
+          <p class="text-sm text-muted max-w-md mx-auto mb-6 leading-relaxed">
+            Your booking for <strong>${roomName}</strong> at Ukiyo Hotel (Seksyen 17, Petaling Jaya) has been registered. Contactless check-in details will be sent to ${email}.
+          </p>
+          <button onclick="closeModal('booking-modal')" class="bg-espresso text-white text-xs uppercase tracking-[0.22em] px-8 py-3.5 cursor-pointer">
+            Return to Ukiyo Hotel
+          </button>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    // Facilities, Gallery & Offers Rendering
+    function renderFacilities() {
+      document.getElementById('facilities-grid').innerHTML = FACILITIES_DATA.map(f => `
+        <div class="group p-7 bg-white border border-[#E4DDD3] hover:border-cobalt transition-all duration-300">
+          <div class="w-11 h-11 mb-5 flex items-center justify-center border border-[#E4DDD3] group-hover:border-cobalt transition-colors">
+            <i data-lucide="${f.icon}" class="w-5 h-5 text-cobalt stroke-[1.4]"></i>
+          </div>
+          <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-espresso mb-2.5">${f.title}</h3>
+          <p class="text-xs sm:text-sm text-muted font-light leading-relaxed">${f.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function getFilteredGallery() {
+      return currentGalleryFilter === 'All' ? GALLERY_DATA : GALLERY_DATA.filter(g => g.category === currentGalleryFilter);
+    }
+
+    function renderGalleryFilters() {
+      const cats = ['All', 'Rooms', 'Suites', 'Details'];
+      document.getElementById('gallery-filters').innerHTML = cats.map(c => `
+        <button onclick="setGalleryFilter('${c}')" class="px-4 py-2 text-[11px] uppercase tracking-[0.18em] border transition-colors cursor-pointer ${currentGalleryFilter === c ? 'bg-espresso text-white border-espresso' : 'bg-ivory text-muted border-[#E4DDD3] hover:border-cobalt'}">
+          ${c}
+        </button>
+      `).join('');
+    }
+
+    function setGalleryFilter(cat) {
+      currentGalleryFilter = cat;
+      renderGalleryFilters();
+      renderGalleryGrid();
+    }
+
+    function renderGalleryGrid() {
+      const items = getFilteredGallery();
+      document.getElementById('gallery-grid').innerHTML = items.map((item, idx) => `
+        <button onclick="openLightbox(${idx})" class="group relative h-72 sm:h-80 overflow-hidden bg-espresso text-left focus:outline-none cursor-pointer">
+          <img src="${item.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-ivory">
+            <span class="text-[9px] uppercase tracking-[0.24em] text-gold block mb-1">${item.category}</span>
+            <h3 class="font-serif-display text-xl leading-snug">${item.title}</h3>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openLightbox(idx) {
+      currentLightboxIdx = idx;
+      renderLightbox();
+      openModal('lightbox-modal');
+    }
+
+    function navigateLightbox(dir) {
+      const items = getFilteredGallery();
+      currentLightboxIdx = (currentLightboxIdx + dir + items.length) % items.length;
+      renderLightbox();
+    }
+
+    function renderLightbox() {
+      const items = getFilteredGallery();
+      const item = items[currentLightboxIdx];
+      if (!item) return;
+      document.getElementById('lightbox-content').innerHTML = `
+        <img src="${item.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${item.title}" class="max-h-[75vh] mx-auto object-contain mb-5" />
+        <p class="text-[10px] uppercase tracking-[0.28em] text-gold mb-1">${item.category} • ${currentLightboxIdx + 1} / ${items.length}</p>
+        <h4 class="font-serif-display text-2xl sm:text-3xl text-white">${item.title}</h4>
+        <p class="text-xs text-white/70 mt-1">${item.subtitle}</p>
+      `;
+    }
+
+    function renderOffers() {
+      document.getElementById('offers-grid').innerHTML = OFFERS_DATA.map(o => `
+        <div class="group bg-white border border-[#E4DDD3] hover:border-gold transition-all duration-500 flex flex-col overflow-hidden">
+          <div class="relative h-56 overflow-hidden">
+            <img src="${o.image}" onerror="this.src='${FALLBACK_IMG}'" alt="${o.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 bg-espresso/90 text-gold text-[9px] font-semibold uppercase tracking-[0.2em] px-3 py-1.5">${o.badge}</span>
+          </div>
+          <div class="p-7 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.22em] text-cobalt font-semibold mb-1">${o.subtitle}</p>
+              <h3 class="font-serif-display text-2xl sm:text-3xl text-espresso mb-3">${o.title}</h3>
+              <p class="text-xs sm:text-sm text-muted font-light leading-relaxed mb-6">${o.desc}</p>
+            </div>
+            <button onclick="openBookingModal('${o.roomId}')" class="self-start inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] font-semibold text-espresso hover:text-cobalt border-b border-espresso hover:border-cobalt pb-1 transition-colors cursor-pointer">
+              <span>Book Package</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      document.getElementById('contact-form').classList.add('hidden');
+      document.getElementById('contact-success-text').textContent = `Thank you, ${name}. Our Ukiyo Hotel desk (yduckbnb@gmail.com) will respond to ${email} shortly.`;
+      document.getElementById('contact-success-box').classList.remove('hidden');
+    }
+
+    function resetContactForm() {
+      document.getElementById('contact-form').reset();
+      document.getElementById('contact-form').classList.remove('hidden');
+      document.getElementById('contact-success-box').classList.add('hidden');
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.remove('hidden');
+        el.classList.add('flex');
+      }
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lightbox = document.getElementById('lightbox-modal');
+      if (!lightbox.classList.contains('hidden')) {
+        if (e.key === 'Escape') closeModal('lightbox-modal');
+        if (e.key === 'ArrowRight') navigateLightbox(1);
+        if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        return;
+      }
+      if (e.key === 'Escape') {
+        ['room-details-modal', 'booking-modal', 'story-modal', 'video-modal'].forEach(closeModal);
+      }
+    });
+  </script>
+</body>
+</html>
+```
